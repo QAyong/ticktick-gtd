@@ -1,0 +1,11 @@
+interface:
+  display_name: "滴答清单 GTD"
+  short_description: "用 GTD 工作流管理滴答清单：捕获→明晰→组织→回顾→执行"
+  default_prompt: "用 $ticktick-gtd 帮我整理滴答清单"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "dida365"
+      description: "滴答清单官方 MCP，用于操作任务、清单、项目等"
+policy:
+  allow_implicit_invocation: true
